@@ -156,3 +156,7 @@ embaixo, que ganha força quando o mouse chega perto.
   0 desliga). Efeitos de personagens de jogadores vão para o chat de todos, em
   uma mensagem separada; efeitos de monstros e NPCs vão só para o GM. Efeitos
   sem duração ou "até o fim do encontro" são ignorados.
+
+
+## 1.10.1
+- Correção: jogadores que entravam sem combate ativo viam o erro "First Strike couldn't draw the tracker". Agora o tracker fica simplesmente invisível até existir um combate.
